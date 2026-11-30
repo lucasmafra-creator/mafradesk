@@ -13,7 +13,7 @@ Este inventário cobre candidatos arquiteturais pesquisados em 14/10/2026. Não 
 | Pion WebRTC | Alternativa Go/WebRTC | MIT | Avaliado; exigiria integrar captura/codec e UI. |
 | SIPSorcery | Alternativa C#/.NET para WebRTC | BSD-3-Clause com restrição adicional BDS BY-NC-SA declarada no upstream atual | Não selecionado por restrição incompatível com a política desejada. |
 | SIPSorceryMedia.FFmpeg | Codec/mídia opcional da alternativa acima | LGPL-2.1 no pacote citado | Não selecionado; LGPL exige análise de distribuição. |
-| PAKE/autenticação de fingerprint | Vincular código temporário à identidade WebRTC | Ainda sem biblioteca escolhida | Gate bloqueante; pesquisar implementação mantida/auditável e licença antes de codificar. |
+| PAKE/autenticação entre pares | Vincular convite temporário à chave e à identidade WebRTC | CPace `pake-cpace 0.1.0`: MIT OR Apache-2.0; OPAQUE: RFC 9807 (informational) | CPace é candidato somente para revisão: Rust, acompanha draft rev. 6 (2022), enquanto o draft atual consultado é rev. 21 em edição no RFC Editor; manutenção/escopo da auditoria/integração multiplataforma precisam de revisão. OPAQUE é augmented cliente-servidor e não encaixa diretamente no convite simétrico entre peers. Nenhum selecionado; gate de implementação bloqueante. Ver `docs/PEER_AUTHENTICATION_REVIEW.md`. |
 
 ## Dependências efetivamente declaradas
 
@@ -39,3 +39,6 @@ Este inventário cobre candidatos arquiteturais pesquisados em 14/10/2026. Não 
 - Pion WebRTC: https://github.com/pion/webrtc
 - SIPSorcery: https://github.com/sipsorcery-org/sipsorcery
 - SIPSorcery FFmpeg adapter: https://github.com/sipsorcery-org/sipsorcery/tree/master/src/SIPSorceryMedia.FFmpeg
+- CPace (candidato, ainda não dependência): https://github.com/1Password/cpace
+- CPace Internet-Draft: https://datatracker.ietf.org/doc/draft-irtf-cfrg-cpace/
+- OPAQUE RFC 9807: https://www.rfc-editor.org/rfc/rfc9807.html
